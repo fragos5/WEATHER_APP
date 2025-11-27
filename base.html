@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Weather App</title>
+  <style>
+    body{font-family: Inter, Roboto, Arial, sans-serif;background:linear-gradient(135deg,#061021 0%,#0b2540 100%);color:#eaf4ff;margin:0;padding:0}
+    .card{background:rgba(255,255,255,0.04);backdrop-filter:blur(6px);border-radius:12px;padding:18px;margin:28px auto;max-width:900px;box-shadow:0 8px 20px rgba(3,10,25,0.6)}
+    h1{margin:0 0 8px 0;color:#bfe6ff}
+    label{display:block;margin:8px 0 4px 0;color:#cfeeff}
+    input, select, button, textarea{background:#071428;border:1px solid rgba(255,255,255,0.06);color:#eaf4ff;padding:10px;border-radius:8px}
+    button{cursor:pointer}
+    .row{display:flex;gap:12px;align-items:center}
+    .muted{color:#93a9bd;font-size:0.9rem}
+    a{color:#9fd6ff}
+  </style>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+  <script defer src="{{ url_for('static', filename='js/theme.js') }}"></script>
+  <script defer src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</head>
+<body>
+  <div class="card">
+    {% block content %}{% endblock %}
+  </div>
+</body>
+</html>

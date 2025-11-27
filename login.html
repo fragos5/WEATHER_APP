@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+  <h1>Weather App Login</h1>
+  <p class="muted">Please sign in with a demo account (admin/password123) or register.</p>
+  <form method="post" action="{{ url_for('login') }}">
+    <label>Username</label>
+    <input type="text" name="username" required>
+    <label>Password</label>
+    <input type="password" name="password" required>
+    <div style="margin-top:12px">
+      <button type="submit">Login</button>
+      <a href="{{ url_for('register') }}" style="margin-left:12px">Register</a>
+    </div>
+  </form>
+{% endblock %}
